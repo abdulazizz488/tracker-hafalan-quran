@@ -1,0 +1,202 @@
+/* ===== RECAP CARD STYLES ===== */
+.recap-container {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-color);
+}
+
+.recap-container.dark {
+  border-color: rgba(16, 185, 129, 0.1);
+}
+
+.recap-header {
+  margin-bottom: 24px;
+}
+
+.recap-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.recap-header p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+/* Tabs */
+.recap-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  background: var(--input-bg);
+  padding: 6px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+}
+
+.recap-tab {
+  flex: 1;
+  padding: 10px 16px;
+  border: none;
+  background: transparent;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+
+.recap-tab:hover {
+  color: var(--color-emerald);
+}
+
+.recap-tab.active {
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+/* Empty */
+.recap-empty {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.recap-empty .empty-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.recap-empty p {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.recap-empty span {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* Recap List */
+.recap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.recap-item {
+  padding: 20px;
+  background: var(--input-bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  transition: var(--transition);
+}
+
+.recap-item:hover {
+  border-color: rgba(16, 185, 129, 0.25);
+  box-shadow: 0 4px 16px rgba(16, 185, 129, 0.06);
+}
+
+.recap-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+
+.recap-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.recap-day-icon {
+  font-size: 18px;
+}
+
+.recap-date span {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.today-badge {
+  padding: 2px 10px;
+  background: linear-gradient(135deg, rgba(16,185,129,0.2), rgba(16,185,129,0.1));
+  border: 1px solid rgba(16,185,129,0.3);
+  border-radius: var(--radius-full);
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  color: var(--color-emerald) !important;
+}
+
+.recap-total {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.recap-ayat {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--color-emerald);
+  line-height: 1;
+}
+
+.recap-ayat-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* Sessions */
+.recap-sessions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.recap-session-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: var(--bg-card);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  font-size: 13px;
+}
+
+.session-surah {
+  font-weight: 600;
+  color: var(--text-primary);
+  flex: 1;
+}
+
+.session-ayat {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.session-kualitas {
+  font-size: 14px;
+}
+
+/* Extra info */
+.recap-extra {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color);
+  font-size: 12px;
+  color: var(--text-secondary);
+}

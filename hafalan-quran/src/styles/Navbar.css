@@ -1,0 +1,188 @@
+/* ===== NAVBAR STYLES ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: var(--sidebar-width);
+  right: 0;
+  height: var(--navbar-height);
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  z-index: 90;
+  box-shadow: var(--shadow);
+  transition: left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navbar.dark {
+  background: rgba(15, 23, 42, 0.92);
+  border-bottom-color: rgba(16, 185, 129, 0.1);
+}
+
+/* Saat sidebar collapsed, navbar geser kiri */
+.sidebar-collapsed .navbar {
+  left: var(--sidebar-collapsed-width);
+}
+
+/* Kiri navbar */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Hamburger — mobile only */
+.hamburger-btn {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 7px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.hamburger-btn:hover { background: rgba(16,185,129,0.1); }
+
+.hamburger-btn span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--text-primary);
+  border-radius: 2px;
+}
+
+/* ===== TOMBOL TOGGLE SIDEBAR DESKTOP ===== */
+.sidebar-toggle-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: var(--input-bg);
+  border: 1.5px solid var(--border-color);
+  border-radius: 9px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.sidebar-toggle-btn:hover {
+  background: rgba(16, 185, 129, 0.1);
+  border-color: var(--color-emerald);
+}
+
+.toggle-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.toggle-bars span {
+  display: block;
+  width: 16px;
+  height: 2px;
+  background: var(--text-secondary);
+  border-radius: 2px;
+  transition: all 0.2s ease;
+}
+
+.sidebar-toggle-btn:hover .toggle-bars span {
+  background: var(--color-emerald);
+}
+
+/* Tanggal */
+.navbar-date {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.date-masehi {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.date-hijri {
+  font-size: 11px;
+  color: var(--color-emerald);
+  font-weight: 500;
+}
+
+/* Kanan */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Dark Mode Toggle */
+.dark-toggle {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-card);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-family: inherit;
+}
+
+.dark-toggle:hover {
+  border-color: var(--color-emerald);
+  color: var(--color-emerald);
+  box-shadow: 0 0 10px rgba(16,185,129,0.15);
+}
+
+.dark-toggle.active {
+  background: rgba(16,185,129,0.1);
+  border-color: var(--color-emerald);
+  color: var(--color-emerald);
+}
+
+.toggle-icon { font-size: 15px; }
+.toggle-label { font-size: 12px; }
+
+/* Avatar */
+.navbar-avatar {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #10b981, #059669);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  box-shadow: 0 0 12px rgba(16,185,129,0.3);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.navbar-avatar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(16,185,129,0.5);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .navbar {
+    left: 0 !important;
+    padding: 0 14px;
+  }
+  .hamburger-btn { display: flex; }
+  .sidebar-toggle-btn { display: none; }
+  .navbar-date { display: none; }
+  .toggle-label { display: none; }
+}
